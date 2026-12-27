@@ -40,5 +40,8 @@
     "worker",
     "web-worker",
     "loader"
-  ]
+  ],
+  "overrides": {
+    "events": "npm:@unabandoned/events@^3.3.8"
+  }
 }
